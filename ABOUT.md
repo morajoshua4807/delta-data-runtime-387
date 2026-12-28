@@ -1,0 +1,5 @@
+# About delta-data-runtime-387
+
+Automation utility project for logs, checks, and web tasks.
+
+This project is maintained as a practical workspace for development notes, automation helpers, and source code examples.
